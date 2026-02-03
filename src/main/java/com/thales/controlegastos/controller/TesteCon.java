@@ -14,7 +14,7 @@ public class TesteCon {
 
     @GetMapping("/mensagem")
     public Map<String, Object> mensagem() {
-        return Map.of(  "texto", "thalis",
+        return Map.of(  "texto", "thales",
                 "status", "ok",
                 "numero", 123);
     }

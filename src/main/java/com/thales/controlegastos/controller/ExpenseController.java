@@ -56,4 +56,9 @@ public class ExpenseController {
 
         return result;
     }
+
+    @DeleteMapping("/delete/{id}")
+    public void delete(@PathVariable Long id) {
+        repository.deleteById(id);
+    }
 }
